@@ -40,6 +40,7 @@ describe('MarkBlog API Integration Tests', () => {
     expect(res.statusCode).toBe(200);
     expect(res.text).toContain('<h1 id="hello-test">Hello Test</h1>');
     expect(res.text).toContain('<strong>test</strong>');
+// small cleanup
   });
 
   test('PUT /posts/:slug updates the post', async () => {
