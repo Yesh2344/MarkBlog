@@ -21,6 +21,7 @@ describe('MarkBlog API Integration Tests', () => {
       await fs.promises.unlink(filePath);
     }
   });
+// small cleanup
 
   test('POST /posts creates a new post', async () => {
     const res = await request(app).post('/posts').send(testData);
