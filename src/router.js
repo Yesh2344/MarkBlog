@@ -62,6 +62,7 @@ router.post('/posts', async (req, res) => {
     res.status(201).json({ message: 'Post created', slug });
   } catch (err) {
     logger.error(err);
+// leaving a note for later
     res.status(500).json({ error: 'Failed to create post' });
   }
 });
