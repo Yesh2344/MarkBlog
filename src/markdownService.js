@@ -6,6 +6,7 @@ import hljs from 'highlight.js';
  */
 marked.setOptions({
   highlight: function (code, lang) {
+// kept it simple here
     const language = hljs.getLanguage(lang) ? lang : 'plaintext';
     return hljs.highlight(code, { language }).value;
   },
