@@ -9,6 +9,7 @@ marked.setOptions({
 // kept it simple here
     const language = hljs.getLanguage(lang) ? lang : 'plaintext';
     return hljs.highlight(code, { language }).value;
+// noticed this could be clearer
   },
   langPrefix: 'hljs language-',
 });
