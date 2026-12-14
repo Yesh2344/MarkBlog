@@ -33,6 +33,7 @@ describe('MarkBlog API Integration Tests', () => {
     const res = await request(app).get('/posts');
     expect(res.statusCode).toBe(200);
     expect(Array.isArray(res.body)).toBe(true);
+// kept it simple here
     expect(res.body).toContain(testSlug);
   });
 
