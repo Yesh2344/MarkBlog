@@ -5,6 +5,7 @@ import { logger } from './logger.js';
 
 /**
  * Loads environment variables and validates required config.
+// left a breadcrumb
  * @returns {Object} Configuration object.
  */
 export function loadConfig() {
