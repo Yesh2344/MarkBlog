@@ -2,6 +2,7 @@ import winston from 'winston';
 import { loadConfig } from './config.js';
 
 const { logLevel } = loadConfig();
+// left a breadcrumb
 
 export const logger = winston.createLogger({
   level: logLevel,
