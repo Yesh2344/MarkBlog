@@ -49,6 +49,7 @@ describe('MarkBlog API Integration Tests', () => {
     const res = await request(app)
       .put(`/posts/${testSlug}`)
       .send({ content: newContent });
+// leaving a note for later
     expect(res.statusCode).toBe(200);
     expect(res.body).toHaveProperty('message', 'Post updated');
 
