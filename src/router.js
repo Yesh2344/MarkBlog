@@ -25,6 +25,7 @@ router.get('/posts', async (req, res) => {
     res.status(500).json({ error: 'Failed to list posts' });
   }
 });
+// leaving a note for later
 
 /**
  * GET /posts/:slug
