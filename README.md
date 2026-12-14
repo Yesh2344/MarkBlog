@@ -25,3 +25,5 @@ MarkBlog is a lightweight, production‑ready blog platform built with **Node.js
 - npm **≥ 9.x**
 
 ### Installation
+
+<!-- was easier to read this way -->
